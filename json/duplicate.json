@@ -3636,15 +3636,6 @@
     "country": "JP"
   },
   {
-    "name": "ゲームセンターベティ",
-    "address": "石川県七尾市舟尾町ウ-38",
-    "location": [
-      37.067194940451,
-      136.906991485558
-    ],
-    "country": "JP"
-  },
-  {
     "name": "ＭＩＲＡＩＮＯイオンモール白山店",
     "address": "石川県白山市横江町５００１番地",
     "location": [
@@ -5526,6 +5517,15 @@
     "country": "JP"
   },
   {
+    "name": "ハローズガーデン新三田",
+    "address": "兵庫県三田市けやき台１‐６‐２イオン三田２番街",
+    "location": [
+      34.9081575,
+      135.1861575
+    ],
+    "country": "JP"
+  },
+  {
     "name": "ＧｉＧＯコロワ甲子園",
     "address": "兵庫県西宮市甲子園高潮町３−３Ｃｒｏｗａ甲子園３Ｆ",
     "location": [
@@ -7020,15 +7020,6 @@
     "country": "EN"
   },
   {
-    "name": "VAN'S PARADISE(TAMSUI)",
-    "address": "No.94 Yingzhuan Rd., Tamsui Dist., New Taipei City,Taiwan",
-    "location": [
-      25.1717774,
-      121.4458778
-    ],
-    "country": "EN"
-  },
-  {
     "name": "TOM'S WORLD (CITY PLAZA@TAMSUI)",
     "address": "4F., No.8, Jhongshan Rd., Tamsui Dist., New Taipei City 25151",
     "location": [
@@ -7083,6 +7074,15 @@
     "country": "EN"
   },
   {
+    "name": "SHIRONEKOYA(TAIPEI)",
+    "address": "1 F No. 50, Nanyang St., Zhongzheng Dist., Taipei City 100007",
+    "location": [
+      25.0440094,
+      121.5159911
+    ],
+    "country": "EN"
+  },
+  {
     "name": "HALA PLANET",
     "address": "130,Sec.4,RooseveltRd.Zhongzheng Dist., Taipei City 100, Taiwan",
     "location": [
@@ -7097,15 +7097,6 @@
     "location": [
       25.0677905,
       121.4820754
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "SHIRONEKOYA(TAIPEI)",
-    "address": "1 F No. 50, Nanyang St., Zhongzheng Dist., Taipei City 100007",
-    "location": [
-      25.0440094,
-      121.5159911
     ],
     "country": "EN"
   },
@@ -7173,20 +7164,20 @@
     "country": "EN"
   },
   {
-    "name": "GiGO METRO WALK",
-    "address": "4F,NO.501 ,SEC.2,JHONGYUAN RD,JHONGLICITY,TAOYUAN COUNTY",
-    "location": [
-      25.0013610040415,
-      121.228575054891
-    ],
-    "country": "EN"
-  },
-  {
     "name": "SHIRONEKOYA(ZHONGLI)",
     "address": "1F., No. 575, Yanping Rd., Zhongli Dist., Taoyuan City 320061",
     "location": [
       24.9547944,
       121.222628
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "TIGER'S WORLD (JC PARK@ZHONGLI)",
+    "address": "4F., No.51, Jhongjheng Rd., Jhongli Dist., Taoyuan City 320001",
+    "location": [
+      24.9541156,
+      121.2240366
     ],
     "country": "EN"
   },
@@ -7200,11 +7191,11 @@
     "country": "EN"
   },
   {
-    "name": "TIGER'S WORLD (JC PARK@ZHONGLI)",
-    "address": "4F., No.51, Jhongjheng Rd., Jhongli Dist., Taoyuan City 320001",
+    "name": "GiGO METRO WALK",
+    "address": "4F,NO.501 ,SEC.2,JHONGYUAN RD,JHONGLICITY,TAOYUAN COUNTY",
     "location": [
-      24.9541156,
-      121.2240366
+      25.0013610040415,
+      121.228575054891
     ],
     "country": "EN"
   },
@@ -7245,11 +7236,11 @@
     "country": "EN"
   },
   {
-    "name": "TOM'S WORLD(CHIN CHIN@TAICHUNG)",
-    "address": "B1F.-2,NO.14, BEITUN RD.,NORTH DISTRICT,TAICHUNG CITY",
+    "name": "HALA PLANET(TAICHUNG YIZHONG)",
+    "address": "No.10, Taiping Rd., North Dist., Taichung City 404008, Taiwan",
     "location": [
-      24.1601922906738,
-      120.691991665929
+      24.1476019,
+      120.6859621
     ],
     "country": "EN"
   },
@@ -7263,11 +7254,11 @@
     "country": "EN"
   },
   {
-    "name": "HALA PLANET(TAICHUNG YIZHONG)",
-    "address": "No.10, Taiping Rd., North Dist., Taichung City 404008, Taiwan",
+    "name": "TOM'S WORLD(CHIN CHIN@TAICHUNG)",
+    "address": "B1F.-2,NO.14, BEITUN RD.,NORTH DISTRICT,TAICHUNG CITY",
     "location": [
-      24.1476019,
-      120.6859621
+      24.1601922906738,
+      120.691991665929
     ],
     "country": "EN"
   },
@@ -7389,20 +7380,20 @@
     "country": "EN"
   },
   {
-    "name": "RHYTHM ARENA 2",
-    "address": "2F No. 102, Tianxiang 1st Rd., Sanmin Dist",
-    "location": [
-      22.6675678,
-      120.3202591
-    ],
-    "country": "EN"
-  },
-  {
     "name": "X50 MGS KAOHSIUNG",
     "address": "No.1-12, Chongcing St., Sanmin Dist., Kaohsiung City 807010",
     "location": [
       22.641157,
       120.301696
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "RHYTHM ARENA 2",
+    "address": "2F No. 102, Tianxiang 1st Rd., Sanmin Dist",
+    "location": [
+      22.6675678,
+      120.3202591
     ],
     "country": "EN"
   },
@@ -8496,6 +8487,15 @@
     "country": "EN"
   },
   {
+    "name": "BEEBEE LAND",
+    "address": "R92A, 2F, H853 Fun Factory, Lisboeta, Macau",
+    "location": [
+      22.1415633,
+      113.5729178
+    ],
+    "country": "EN"
+  },
+  {
     "name": "QUANTUM SM NORTH EDSA",
     "address": "SM NORHT EDSA, QUEZON CITY",
     "location": [
@@ -8546,15 +8546,6 @@
     "location": [
       10.6707928,
       122.9426587
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "Q POWER STATION MALL OF ASIA",
-    "address": "3/F North Wing Expansion Area, SM Mall of Asia,OceanDrive,PASAY",
-    "location": [
-      14.5349838,
-      120.9826825
     ],
     "country": "EN"
   },
@@ -8658,15 +8649,6 @@
     "country": "EN"
   },
   {
-    "name": "MOLLY FANTASY - OCEAN CITY",
-    "address": "L2-26, Vincom Mega Mall Ocean City, Nghia Tru Commune, Hung Yen",
-    "location": [
-      20.9520601,
-      105.9751024
-    ],
-    "country": "EN"
-  },
-  {
     "name": "DREAM GAMES(LONG BIEN)",
     "address": "27 Co Linh Street, Long Bien Ward, Long Bien District, Ha Noi",
     "location": [
@@ -8735,15 +8717,6 @@
     "location": [
       20.8324943,
       106.682241
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "MOLLY FANTASY HAI PHONG 2F",
-    "address": "10 Vo Nguyen Giap,Du Hang Kenh,Le Chan Hai Phong,Vietnam",
-    "location": [
-      20.833226,
-      106.6824513
     ],
     "country": "EN"
   },

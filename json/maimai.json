@@ -513,6 +513,15 @@
     "country": "JP"
   },
   {
+    "name": "ゆりの木ボウル",
+    "address": "青森県八戸市鷹匠小路１０",
+    "location": [
+      40.5066344149301,
+      141.493240556414
+    ],
+    "country": "JP"
+  },
+  {
     "name": "ファンタジードーム八戸",
     "address": "青森県八戸市江陽２−１４−１",
     "location": [
@@ -7668,15 +7677,6 @@
     "country": "JP"
   },
   {
-    "name": "ゆめシティ　ゆめパーク",
-    "address": "山口県下関市伊倉新町３−１−１",
-    "location": [
-      34.0067348450523,
-      130.934055057672
-    ],
-    "country": "JP"
-  },
-  {
     "name": "タイトーＦステーション山口メルクス店",
     "address": "山口県山口市大字黒川８２−１ハイパーモールメルクス内",
     "location": [
@@ -9126,15 +9126,6 @@
     "country": "EN"
   },
   {
-    "name": "VAN'S PARADISE(TAMSUI)",
-    "address": "No.94 Yingzhuan Rd., Tamsui Dist., New Taipei City,Taiwan",
-    "location": [
-      25.1717774,
-      121.4458778
-    ],
-    "country": "EN"
-  },
-  {
     "name": "TOM'S WORLD (CITY PLAZA@TAMSUI)",
     "address": "4F., No.8, Jhongshan Rd., Tamsui Dist., New Taipei City 25151",
     "location": [
@@ -9162,20 +9153,20 @@
     "country": "EN"
   },
   {
-    "name": "CATCH BUFFET(DA-NAN@SHLIN)",
-    "address": "1F.No.48,Sec.1,YangdeBlvd.Shilin Dist.TaipeiCity11146,Taiwan",
-    "location": [
-      25.0950492,
-      121.5246077
-    ],
-    "country": "EN"
-  },
-  {
     "name": "HALA PLANET(SHILIN)",
     "address": "No. 43, Wenlin Rd., Shilin Dist., Taipei City 111012",
     "location": [
       25.0868787,
       121.5255253
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "CATCH BUFFET(DA-NAN@SHLIN)",
+    "address": "1F.No.48,Sec.1,YangdeBlvd.Shilin Dist.TaipeiCity11146,Taiwan",
+    "location": [
+      25.0950492,
+      121.5246077
     ],
     "country": "EN"
   },
@@ -9198,6 +9189,15 @@
     "country": "EN"
   },
   {
+    "name": "SHIRONEKOYA(TAIPEI)",
+    "address": "1 F No. 50, Nanyang St., Zhongzheng Dist., Taipei City 100007",
+    "location": [
+      25.0440094,
+      121.5159911
+    ],
+    "country": "EN"
+  },
+  {
     "name": "HALA PLANET",
     "address": "130,Sec.4,RooseveltRd.Zhongzheng Dist., Taipei City 100, Taiwan",
     "location": [
@@ -9212,15 +9212,6 @@
     "location": [
       25.0677905,
       121.4820754
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "SHIRONEKOYA(TAIPEI)",
-    "address": "1 F No. 50, Nanyang St., Zhongzheng Dist., Taipei City 100007",
-    "location": [
-      25.0440094,
-      121.5159911
     ],
     "country": "EN"
   },
@@ -9315,20 +9306,20 @@
     "country": "EN"
   },
   {
-    "name": "TOM'S WORLD(FE21@TAOYUAN)",
-    "address": "12F., NO.20,ZHONGZHENG RD.,TAOYUAN CITY, TAOYUAN COUNTY",
-    "location": [
-      24.9898544722003,
-      121.313921236771
-    ],
-    "country": "EN"
-  },
-  {
     "name": "HALA PLANET(TAOYUAN)",
     "address": "No. 168, Fuxing Rd., Taoyuan Dist., Taoyuan City 330046",
     "location": [
       24.9904077,
       121.312293
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "TOM'S WORLD(FE21@TAOYUAN)",
+    "address": "12F., NO.20,ZHONGZHENG RD.,TAOYUAN CITY, TAOYUAN COUNTY",
+    "location": [
+      24.9898544722003,
+      121.313921236771
     ],
     "country": "EN"
   },
@@ -9351,15 +9342,6 @@
     "country": "EN"
   },
   {
-    "name": "GiGO METRO WALK",
-    "address": "4F,NO.501 ,SEC.2,JHONGYUAN RD,JHONGLICITY,TAOYUAN COUNTY",
-    "location": [
-      25.0013610040415,
-      121.228575054891
-    ],
-    "country": "EN"
-  },
-  {
     "name": "SHIRONEKOYA(ZHONGLI)",
     "address": "1F., No. 575, Yanping Rd., Zhongli Dist., Taoyuan City 320061",
     "location": [
@@ -9374,6 +9356,15 @@
     "location": [
       24.9721514,
       121.2053963
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "TIGER'S WORLD (JC PARK@ZHONGLI)",
+    "address": "4F., No.51, Jhongjheng Rd., Jhongli Dist., Taoyuan City 320001",
+    "location": [
+      24.9541156,
+      121.2240366
     ],
     "country": "EN"
   },
@@ -9396,11 +9387,11 @@
     "country": "EN"
   },
   {
-    "name": "TIGER'S WORLD (JC PARK@ZHONGLI)",
-    "address": "4F., No.51, Jhongjheng Rd., Jhongli Dist., Taoyuan City 320001",
+    "name": "GiGO METRO WALK",
+    "address": "4F,NO.501 ,SEC.2,JHONGYUAN RD,JHONGLICITY,TAOYUAN COUNTY",
     "location": [
-      24.9541156,
-      121.2240366
+      25.0013610040415,
+      121.228575054891
     ],
     "country": "EN"
   },
@@ -9468,20 +9459,11 @@
     "country": "EN"
   },
   {
-    "name": "TOM'S WORLD(CHIN CHIN@TAICHUNG)",
-    "address": "B1F.-2,NO.14, BEITUN RD.,NORTH DISTRICT,TAICHUNG CITY",
+    "name": "HALA PLANET(TAICHUNG YIZHONG)",
+    "address": "No.10, Taiping Rd., North Dist., Taichung City 404008, Taiwan",
     "location": [
-      24.1601922906738,
-      120.691991665929
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "WAWA EMPIRE(YIJHONG)",
-    "address": "1F,NO.9,ZUNXIAN ST., NORTH DIST.TAICHUNG CITY 404,TAIWAN(R.O.C.)",
-    "location": [
-      24.1488236,
-      120.6853439
+      24.1476019,
+      120.6859621
     ],
     "country": "EN"
   },
@@ -9495,11 +9477,20 @@
     "country": "EN"
   },
   {
-    "name": "HALA PLANET(TAICHUNG YIZHONG)",
-    "address": "No.10, Taiping Rd., North Dist., Taichung City 404008, Taiwan",
+    "name": "WAWA EMPIRE(YIJHONG)",
+    "address": "1F,NO.9,ZUNXIAN ST., NORTH DIST.TAICHUNG CITY 404,TAIWAN(R.O.C.)",
     "location": [
-      24.1476019,
-      120.6859621
+      24.1488236,
+      120.6853439
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "TOM'S WORLD(CHIN CHIN@TAICHUNG)",
+    "address": "B1F.-2,NO.14, BEITUN RD.,NORTH DISTRICT,TAICHUNG CITY",
+    "location": [
+      24.1601922906738,
+      120.691991665929
     ],
     "country": "EN"
   },
@@ -9567,20 +9558,20 @@
     "country": "EN"
   },
   {
-    "name": "SIN YI CITY (ZHANQIAN)",
-    "address": "NO.12,SANMIN RD.,FENGYUAN DIST.TAICHUNG CITY 420,TAIWAN",
-    "location": [
-      24.2513923,
-      120.7210256
-    ],
-    "country": "EN"
-  },
-  {
     "name": "RED HAT ELEPHANT(SOGO@FENGYUAN)",
     "address": "10F., NO.2, FUXING RD., FENGYUAN DIST.,TAICHUNG CITY 420, TAIWAN",
     "location": [
       24.250721,
       120.720649
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "SIN YI CITY (ZHANQIAN)",
+    "address": "NO.12,SANMIN RD.,FENGYUAN DIST.TAICHUNG CITY 420,TAIWAN",
+    "location": [
+      24.2513923,
+      120.7210256
     ],
     "country": "EN"
   },
@@ -9657,20 +9648,11 @@
     "country": "EN"
   },
   {
-    "name": "TOM'S WORLD(FOCUS@TAINAN)",
-    "address": "9F.,NO.166, ZHONGSHAN RD.,WEST CENTRAL DIST., TAINAN CITY",
+    "name": "TOM'S WORLD (MITSUKOSHI@TAINAN)",
+    "address": "6F.No.658,Sec.1,XimenRd.,West Central Dist.,TainanCity70051",
     "location": [
-      22.995715824494,
-      120.210264941139
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "TOM'S WORLD (CIAO-LI@TAINAN))",
-    "address": "2F.No.239,ZhongzhengRd.West Central Dist.,TainanCity70055,Taiwan",
-    "location": [
-      22.9948212,
-      120.1964522
+      22.990311,
+      120.197495
     ],
     "country": "EN"
   },
@@ -9684,11 +9666,20 @@
     "country": "EN"
   },
   {
-    "name": "TOM'S WORLD (MITSUKOSHI@TAINAN)",
-    "address": "6F.No.658,Sec.1,XimenRd.,West Central Dist.,TainanCity70051",
+    "name": "TOM'S WORLD (CIAO-LI@TAINAN))",
+    "address": "2F.No.239,ZhongzhengRd.West Central Dist.,TainanCity70055,Taiwan",
     "location": [
-      22.990311,
-      120.197495
+      22.9948212,
+      120.1964522
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "TOM'S WORLD(FOCUS@TAINAN)",
+    "address": "9F.,NO.166, ZHONGSHAN RD.,WEST CENTRAL DIST., TAINAN CITY",
+    "location": [
+      22.995715824494,
+      120.210264941139
     ],
     "country": "EN"
   },
@@ -9711,20 +9702,20 @@
     "country": "EN"
   },
   {
-    "name": "TOM'S WORLD (KAIYUAN@TAINAN)",
-    "address": "1F.,No.219,KaiyuanRd.,NorthDist.,TainanCity70442,Taiwan",
-    "location": [
-      23.00743,
-      120.22004
-    ],
-    "country": "EN"
-  },
-  {
     "name": "TOM'S WORLD(XIMEN@TAINAN)",
     "address": "1F.,NO.273,SEC.4, XIMEN RD.,NORTH DIST., TAINAN CITY",
     "location": [
       23.013162,
       120.208839
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "TOM'S WORLD (KAIYUAN@TAINAN)",
+    "address": "1F.,No.219,KaiyuanRd.,NorthDist.,TainanCity70442,Taiwan",
+    "location": [
+      23.00743,
+      120.22004
     ],
     "country": "EN"
   },
@@ -9747,6 +9738,15 @@
     "country": "EN"
   },
   {
+    "name": "TOM'S WORLD(MITSUKOSHI@ZUOYING 2F)",
+    "address": "2F.No.123,GaotieRd.,Zuoying Dist.,KaohsiungCity81361",
+    "location": [
+      22.6877358,
+      120.2916524
+    ],
+    "country": "EN"
+  },
+  {
     "name": "TOM'S WORLD (HANSHIN@KAOHSIUNG)",
     "address": "6F.No.777, Bo'ai 2ndRd.ZuoyingDist.KaohsiungCity813603,Taiwan",
     "location": [
@@ -9765,11 +9765,11 @@
     "country": "EN"
   },
   {
-    "name": "TOM'S WORLD(MITSUKOSHI@ZUOYING 2F)",
-    "address": "2F.No.123,GaotieRd.,Zuoying Dist.,KaohsiungCity81361",
+    "name": "X50 MGS KAOHSIUNG",
+    "address": "No.1-12, Chongcing St., Sanmin Dist., Kaohsiung City 807010",
     "location": [
-      22.6877358,
-      120.2916524
+      22.641157,
+      120.301696
     ],
     "country": "EN"
   },
@@ -9783,29 +9783,11 @@
     "country": "EN"
   },
   {
-    "name": "X50 MGS KAOHSIUNG",
-    "address": "No.1-12, Chongcing St., Sanmin Dist., Kaohsiung City 807010",
-    "location": [
-      22.641157,
-      120.301696
-    ],
-    "country": "EN"
-  },
-  {
     "name": "TOM'S WORLD(SKM PARK@KAOHSIUNG 3F)",
     "address": "NO.100,ZHONGSHAN4TH RD.,QIANZHENDIST.,KAOHSIUNG CITY806,TAIWAN",
     "location": [
       22.5872135,
       120.3232481
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "TOM'S WORLD(DREAM MALL@KAOHSIUNG)",
-    "address": "B1., NO.789, ZHONGHUA 5TH RD.QIANZHEN DIST., KAOHSIUNG CITY",
-    "location": [
-      22.6227313709171,
-      120.358046096295
     ],
     "country": "EN"
   },
@@ -9824,6 +9806,15 @@
     "location": [
       22.5824875,
       120.3288911
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "TOM'S WORLD(DREAM MALL@KAOHSIUNG)",
+    "address": "B1., NO.789, ZHONGHUA 5TH RD.QIANZHEN DIST., KAOHSIUNG CITY",
+    "location": [
+      22.6227313709171,
+      120.358046096295
     ],
     "country": "EN"
   },
@@ -12501,15 +12492,6 @@
     "country": "EN"
   },
   {
-    "name": "WILLOWS HUCKLEBERRY LAND",
-    "address": "8730 HWY 2 E HUNGRY HORSE MT 59919",
-    "location": [
-      48.3856642,
-      -114.0704014
-    ],
-    "country": "EN"
-  },
-  {
     "name": "ROUND1 GATEWAY MALL",
     "address": "6100 O St., Space 190A, Lincoln, NE 68505",
     "location": [
@@ -12987,15 +12969,6 @@
     "country": "EN"
   },
   {
-    "name": "QUANTUM(SM STA.MESA)",
-    "address": "3FSMCitySta.Mesa,RamonMagsaysayBoulevard cor.AranetaAve,QuenzonC",
-    "location": [
-      14.6055525,
-      121.0186901
-    ],
-    "country": "EN"
-  },
-  {
     "name": "QUANTUM SM NORTH EDSA",
     "address": "SM NORHT EDSA, QUEZON CITY",
     "location": [
@@ -13010,6 +12983,15 @@
     "location": [
       14.708228,
       121.0373958
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "QUANTUM(SM STA.MESA)",
+    "address": "3FSMCitySta.Mesa,RamonMagsaysayBoulevard cor.AranetaAve,QuenzonC",
+    "location": [
+      14.6055525,
+      121.0186901
     ],
     "country": "EN"
   },
@@ -13059,20 +13041,20 @@
     "country": "EN"
   },
   {
-    "name": "CLUB SYNERGY SM MEGAMALL",
-    "address": "LGF SM MEGAMALL, JULIA VARGAS COR EDSA, MANDALUYONG CITY",
-    "location": [
-      14.5851052,
-      121.0569621
-    ],
-    "country": "EN"
-  },
-  {
     "name": "Q POWER STATION SHANGRILA",
     "address": "EASTWING EDSA CORNER SHAW BOULEVARD, MANDALUYONG CITY",
     "location": [
       14.5812818,
       121.0538687
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "CLUB SYNERGY SM MEGAMALL",
+    "address": "LGF SM MEGAMALL, JULIA VARGAS COR EDSA, MANDALUYONG CITY",
+    "location": [
+      14.5851052,
+      121.0569621
     ],
     "country": "EN"
   },
@@ -13091,15 +13073,6 @@
     "location": [
       10.6707928,
       122.9426587
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "Q POWER STATION MALL OF ASIA",
-    "address": "3/F North Wing Expansion Area, SM Mall of Asia,OceanDrive,PASAY",
-    "location": [
-      14.5349838,
-      120.9826825
     ],
     "country": "EN"
   },
@@ -13158,11 +13131,11 @@
     "country": "EN"
   },
   {
-    "name": "TIMEZONE TRINOMA MALL",
-    "address": "4th Floor Trinoma North Ave. Bagong Pag-asa, Quezon City",
+    "name": "TIMEZONE SM NORTH THE BLOCK",
+    "address": "5th Lv SM City North Edsa The Block Sto. Cristo District 1",
     "location": [
-      14.6533554,
-      121.0333699
+      14.6568806,
+      121.0305123
     ],
     "country": "EN"
   },
@@ -13176,6 +13149,15 @@
     "country": "EN"
   },
   {
+    "name": "TIMEZONE ROBINSONS MAGNOLIA",
+    "address": "4F RobinsonsMagnolia, Aurora Blvd, Dona Hemady St, New Manila",
+    "location": [
+      14.61494,
+      121.0376436
+    ],
+    "country": "EN"
+  },
+  {
     "name": "TIMEZONE UP TOWN CENTER",
     "address": "2F UP Town Center Phase 2 Katipunan Ave. U.P. Campus, Diliman",
     "location": [
@@ -13185,11 +13167,11 @@
     "country": "EN"
   },
   {
-    "name": "TIMEZONE ROBINSONS MAGNOLIA",
-    "address": "4F RobinsonsMagnolia, Aurora Blvd, Dona Hemady St, New Manila",
+    "name": "TIMEZONE TRINOMA MALL",
+    "address": "4th Floor Trinoma North Ave. Bagong Pag-asa, Quezon City",
     "location": [
-      14.61494,
-      121.0376436
+      14.6533554,
+      121.0333699
     ],
     "country": "EN"
   },
@@ -13257,6 +13239,15 @@
     "country": "EN"
   },
   {
+    "name": "TIMEZONE MANILA BAY",
+    "address": "3rd Floor Ayala Malls Manila Bay, Macapagal Blvd., Brgy. Tambo,",
+    "location": [
+      14.5227313,
+      120.9873857
+    ],
+    "country": "EN"
+  },
+  {
     "name": "TIMEZONE AYALA MALLS FELIZ",
     "address": "5F Ayala Malls Feliz, Marcos Hwy & Amang Rodriguez Av,",
     "location": [
@@ -13320,6 +13311,15 @@
     "country": "EN"
   },
   {
+    "name": "QUANTUM SM BATAAN",
+    "address": "2nd Level, Sm City Bataan, Balanga, Bataan",
+    "location": [
+      14.6824965,
+      120.5381408
+    ],
+    "country": "EN"
+  },
+  {
     "name": "QUANTUM SM LUCENA",
     "address": "2nd FL,140 Dalahican Road, corner Maharlika Hwy, Lucena",
     "location": [
@@ -13352,15 +13352,6 @@
     "location": [
       14.3128036,
       121.0983253
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "QUANTUM SM SEASIDE CEBU",
-    "address": "3104-3106 SM SEASIDE COMPLEX, SOUTH ROAD PROPERTIES, CEBU CITY",
-    "location": [
-      10.2816376,
-      123.8815772
     ],
     "country": "EN"
   },
@@ -13460,15 +13451,6 @@
     "location": [
       20.9454327,
       106.3434358
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "MOLLY FANTASY - OCEAN CITY",
-    "address": "L2-26, Vincom Mega Mall Ocean City, Nghia Tru Commune, Hung Yen",
-    "location": [
-      20.9520601,
-      105.9751024
     ],
     "country": "EN"
   },
@@ -13604,15 +13586,6 @@
     "location": [
       20.8324943,
       106.682241
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "MOLLY FANTASY HAI PHONG 2F",
-    "address": "10 Vo Nguyen Giap,Du Hang Kenh,Le Chan Hai Phong,Vietnam",
-    "location": [
-      20.833226,
-      106.6824513
     ],
     "country": "EN"
   },
