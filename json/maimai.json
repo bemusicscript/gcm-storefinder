@@ -342,15 +342,6 @@
     "country": "JP"
   },
   {
-    "name": "ＭＥＧＡＧＥＴ釧路",
-    "address": "北海道釧路郡釧路町木場２丁目１ー１",
-    "location": [
-      43.0089189731705,
-      144.408003524606
-    ],
-    "country": "JP"
-  },
-  {
     "name": "キャッツアイ恵庭店",
     "address": "北海道恵庭市住吉町２丁目９−１",
     "location": [
@@ -6435,15 +6426,6 @@
     "country": "JP"
   },
   {
-    "name": "ｎａｍｃｏ梅田店",
-    "address": "大阪府大阪市北区小松原町３ー３ＯＳビル２Ｆ",
-    "location": [
-      34.7027815174159,
-      135.500396034254
-    ],
-    "country": "JP"
-  },
-  {
     "name": "ＧｉＧＯ東梅田",
     "address": "大阪府大阪市北区堂山町９−２８",
     "location": [
@@ -6462,6 +6444,15 @@
     "country": "JP"
   },
   {
+    "name": "ｎａｍｃｏ梅田店",
+    "address": "大阪府大阪市北区小松原町３ー３ＯＳビル２Ｆ",
+    "location": [
+      34.7027815174159,
+      135.500396034254
+    ],
+    "country": "JP"
+  },
+  {
     "name": "ＧｉＧＯあべのアポロ３Ｆ",
     "address": "大阪府大阪市阿倍野区阿倍野筋１‐５‐３１　アポロビル３Ｆ",
     "location": [
@@ -6476,15 +6467,6 @@
     "location": [
       34.6964966,
       135.5593162
-    ],
-    "country": "JP"
-  },
-  {
-    "name": "ＧｉＧＯ今福",
-    "address": "大阪府大阪市城東区今福東１−９−３４",
-    "location": [
-      34.7009266,
-      135.5574414
     ],
     "country": "JP"
   },
@@ -6741,15 +6723,6 @@
     "country": "JP"
   },
   {
-    "name": "アミパラ大東店",
-    "address": "大阪府大東市南新田２丁目３番５号",
-    "location": [
-      34.7011363065727,
-      135.638596963229
-    ],
-    "country": "JP"
-  },
-  {
     "name": "あそＶＩＶＡ阪急茨木店",
     "address": "大阪府茨木市永代町６−２スポーツプラザ茨木２Ｆ",
     "location": [
@@ -6782,15 +6755,6 @@
     "location": [
       34.4867343,
       135.4180002
-    ],
-    "country": "JP"
-  },
-  {
-    "name": "アミパラ光明池店",
-    "address": "大阪府和泉市室堂町８２４−３６",
-    "location": [
-      34.4717247,
-      135.4765921
     ],
     "country": "JP"
   },
@@ -8811,15 +8775,6 @@
     "country": "JP"
   },
   {
-    "name": "パスカランド日田店",
-    "address": "大分県日田市大字庄手６４８番地７１イオンタウン日田店専門店棟",
-    "location": [
-      33.312452,
-      130.916965
-    ],
-    "country": "JP"
-  },
-  {
     "name": "ＦＥＳＴＡコスモタウン佐伯店",
     "address": "大分県佐伯市鶴岡西町２丁目１６３番地 コスモタウン佐伯内",
     "location": [
@@ -9126,6 +9081,15 @@
     "country": "EN"
   },
   {
+    "name": "VAN'S PARADISE(TAMSUI)",
+    "address": "No.94 Yingzhuan Rd., Tamsui Dist., New Taipei City,Taiwan",
+    "location": [
+      25.1717774,
+      121.4458778
+    ],
+    "country": "EN"
+  },
+  {
     "name": "TOM'S WORLD (CITY PLAZA@TAMSUI)",
     "address": "4F., No.8, Jhongshan Rd., Tamsui Dist., New Taipei City 25151",
     "location": [
@@ -9315,11 +9279,11 @@
     "country": "EN"
   },
   {
-    "name": "TOM'S WORLD(FE21@TAOYUAN)",
-    "address": "12F., NO.20,ZHONGZHENG RD.,TAOYUAN CITY, TAOYUAN COUNTY",
+    "name": "SHIRONEKOYA",
+    "address": "No.127, Fuxing Rd., Taoyuan Dist., TaoyuanCity33066,Taiwan",
     "location": [
-      24.9898544722003,
-      121.313921236771
+      24.990303,
+      121.312723
     ],
     "country": "EN"
   },
@@ -9333,47 +9297,11 @@
     "country": "EN"
   },
   {
-    "name": "SHIRONEKOYA",
-    "address": "No.127, Fuxing Rd., Taoyuan Dist., TaoyuanCity33066,Taiwan",
+    "name": "TOM'S WORLD(FE21@TAOYUAN)",
+    "address": "12F., NO.20,ZHONGZHENG RD.,TAOYUAN CITY, TAOYUAN COUNTY",
     "location": [
-      24.990303,
-      121.312723
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "SHIRONEKOYA(ZHONGLI)",
-    "address": "1F., No. 575, Yanping Rd., Zhongli Dist., Taoyuan City 320061",
-    "location": [
-      24.9547944,
-      121.222628
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "TIGER'S WORLD-CARREFOUR ZHONGYUAN",
-    "address": "1F.,No.501,Sec.2,Zhonghua Rd.,Zhongli Dist.,Taoyuan City 320021",
-    "location": [
-      24.9721514,
-      121.2053963
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "TIGER'S WORLD (JC PARK@ZHONGLI)",
-    "address": "4F., No.51, Jhongjheng Rd., Jhongli Dist., Taoyuan City 320001",
-    "location": [
-      24.9541156,
-      121.2240366
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "RED HAT ELEPHANT(SOGO@ZHONGLI )",
-    "address": "11F,NO.357YUANHUA RD., JHONGLI CITY, TAOYUAN COUNTY",
-    "location": [
-      24.962581,
-      121.223555
+      24.9898544722003,
+      121.313921236771
     ],
     "country": "EN"
   },
@@ -9387,6 +9315,33 @@
     "country": "EN"
   },
   {
+    "name": "TIGER'S WORLD (JC PARK@ZHONGLI)",
+    "address": "4F., No.51, Jhongjheng Rd., Jhongli Dist., Taoyuan City 320001",
+    "location": [
+      24.9541156,
+      121.2240366
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "TIGER'S WORLD-CARREFOUR ZHONGYUAN",
+    "address": "1F.,No.501,Sec.2,Zhonghua Rd.,Zhongli Dist.,Taoyuan City 320021",
+    "location": [
+      24.9721514,
+      121.2053963
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "SHIRONEKOYA(ZHONGLI)",
+    "address": "1F., No. 575, Yanping Rd., Zhongli Dist., Taoyuan City 320061",
+    "location": [
+      24.9547944,
+      121.222628
+    ],
+    "country": "EN"
+  },
+  {
     "name": "GiGO METRO WALK",
     "address": "4F,NO.501 ,SEC.2,JHONGYUAN RD,JHONGLICITY,TAOYUAN COUNTY",
     "location": [
@@ -9396,20 +9351,20 @@
     "country": "EN"
   },
   {
+    "name": "RED HAT ELEPHANT(SOGO@ZHONGLI )",
+    "address": "11F,NO.357YUANHUA RD., JHONGLI CITY, TAOYUAN COUNTY",
+    "location": [
+      24.962581,
+      121.223555
+    ],
+    "country": "EN"
+  },
+  {
     "name": "CARTOONNI",
     "address": "7F., No.112, Sec. 1, Nankan Rd.Luzhu Dist., Taoyuan City 338207",
     "location": [
       25.0462073,
       121.2953089
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "TOM'S WORLD(JHONGSING@HSINCHU)",
-    "address": "1F.,NO.32, LINSEN RD.,HSINCHU CITY,",
-    "location": [
-      24.801872,
-      120.9689311
     ],
     "country": "EN"
   },
@@ -9432,11 +9387,29 @@
     "country": "EN"
   },
   {
+    "name": "TOM'S WORLD(JHONGSING@HSINCHU)",
+    "address": "1F.,NO.32, LINSEN RD.,HSINCHU CITY,",
+    "location": [
+      24.801872,
+      120.9689311
+    ],
+    "country": "EN"
+  },
+  {
     "name": "TOM'S WORLD(SHANG-SHUN WORLD@MIAOLI)",
     "address": "6F., No.105, Zhongyang Rd., Toufen City, Miaoli County 35157",
     "location": [
       24.6890502,
       120.9014187
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "TAIKOSOUP TAICHUNG",
+    "address": "2F No.314, Sec 3, Fuxing Rd. South Dist, Taichung City 402001",
+    "location": [
+      24.1208445,
+      120.6624117
     ],
     "country": "EN"
   },
@@ -9558,20 +9531,20 @@
     "country": "EN"
   },
   {
-    "name": "RED HAT ELEPHANT(SOGO@FENGYUAN)",
-    "address": "10F., NO.2, FUXING RD., FENGYUAN DIST.,TAICHUNG CITY 420, TAIWAN",
-    "location": [
-      24.250721,
-      120.720649
-    ],
-    "country": "EN"
-  },
-  {
     "name": "SIN YI CITY (ZHANQIAN)",
     "address": "NO.12,SANMIN RD.,FENGYUAN DIST.TAICHUNG CITY 420,TAIWAN",
     "location": [
       24.2513923,
       120.7210256
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "RED HAT ELEPHANT(SOGO@FENGYUAN)",
+    "address": "10F., NO.2, FUXING RD., FENGYUAN DIST.,TAICHUNG CITY 420, TAIWAN",
+    "location": [
+      24.250721,
+      120.720649
     ],
     "country": "EN"
   },
@@ -10557,6 +10530,15 @@
     "country": "EN"
   },
   {
+    "name": "VISION CITY VIDEO GAMES PARK",
+    "address": "VisonCityVideoGamesPark,ResortsWorldGenting,69000,Pahang Darul M",
+    "location": [
+      3.423871,
+      101.792679
+    ],
+    "country": "EN"
+  },
+  {
     "name": "FUN SCAPE@LOTUS'S BAGAN AJAM",
     "address": "G3,TESCO BAGAN AJAM ,LOT 2816,12300 BUTTERWORTH PULAU PINANG",
     "location": [
@@ -10719,20 +10701,20 @@
     "country": "EN"
   },
   {
-    "name": "MOLLY FANTASY SHAH ALAM",
-    "address": "13/64,Persiaran Akuatik,Seksyen13,40100 Shah Alam,Selangor",
-    "location": [
-      3.0725063,
-      101.5391023
-    ],
-    "country": "EN"
-  },
-  {
     "name": "MOLLY FANTASY SETIA CITY MALL",
     "address": "Bandar Setia Alam,Seksyen U13,40170 Shah Alam",
     "location": [
       3.0946288,
       101.4455208
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "MOLLY FANTASY SHAH ALAM",
+    "address": "13/64,Persiaran Akuatik,Seksyen13,40100 Shah Alam,Selangor",
+    "location": [
+      3.0725063,
+      101.5391023
     ],
     "country": "EN"
   },
@@ -11034,15 +11016,6 @@
     "country": "EN"
   },
   {
-    "name": "YEONGDEUNGPO ACTION",
-    "address": "15,YEONGJUNG-RO,YEONGDEUNGPO-GU,SEOUL",
-    "location": [
-      37.517007,
-      126.9041419
-    ],
-    "country": "EN"
-  },
-  {
     "name": "G2ZONE YEONGDEUNGPO",
     "address": "16, Yeongjung-ro 4-gil, Yeongdeungpo-gu, Seoul, Korea",
     "location": [
@@ -11052,11 +11025,11 @@
     "country": "EN"
   },
   {
-    "name": "ZZANG ORAKSIL HONGDAE",
-    "address": "69, Eoulmadang-ro, Mapo-gu, Seoul",
+    "name": "YEONGDEUNGPO ACTION",
+    "address": "15,YEONGJUNG-RO,YEONGDEUNGPO-GU,SEOUL",
     "location": [
-      37.5512385,
-      126.9210941
+      37.517007,
+      126.9041419
     ],
     "country": "EN"
   },
@@ -11070,11 +11043,29 @@
     "country": "EN"
   },
   {
+    "name": "ZZANG ORAKSIL HONGDAE",
+    "address": "69, Eoulmadang-ro, Mapo-gu, Seoul",
+    "location": [
+      37.5512385,
+      126.9210941
+    ],
+    "country": "EN"
+  },
+  {
     "name": "YEONSINNAE JJANGGU GAME",
     "address": "8-8, Yeonseo-ro 29-gil, Eunpyeong-gu, Seoul",
     "location": [
       37.6189525,
       126.9196972
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "PAPER STUDIO",
+    "address": "85, Bongujae-ro 33-gil, Jungnang-gu, Seoul, Republic of Korea",
+    "location": [
+      37.5959378,
+      127.0895616
     ],
     "country": "EN"
   },
@@ -11115,6 +11106,24 @@
     "country": "EN"
   },
   {
+    "name": "ZZANG GAME DONGSUNG-RO 2ND",
+    "address": "1F 36，Dongseong-ro 6-gil，Jung-gu，Daegu，Korea",
+    "location": [
+      35.8685735,
+      128.5972614
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "NOLJA GAME",
+    "address": "2F, 18, Jungang-daero 81-gil, Jung-gu, Daegu",
+    "location": [
+      35.8698745,
+      128.5926402
+    ],
+    "country": "EN"
+  },
+  {
     "name": "ROYAL GAME",
     "address": "454-1, Jungang-daero, Jung-gu, Daegu",
     "location": [
@@ -11129,24 +11138,6 @@
     "location": [
       35.8700487,
       128.5955018
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "NOLJA GAME",
-    "address": "2F, 18, Jungang-daero 81-gil, Jung-gu, Daegu",
-    "location": [
-      35.8698745,
-      128.5926402
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "ZZANG GAME DONGSUNG-RO 2ND",
-    "address": "1F 36，Dongseong-ro 6-gil，Jung-gu，Daegu，Korea",
-    "location": [
-      35.8685735,
-      128.5972614
     ],
     "country": "EN"
   },
@@ -12240,11 +12231,38 @@
     "country": "EN"
   },
   {
+    "name": "GAMEPLAY ARCADE",
+    "address": "250 town center E, Santa Maria Ca 93454",
+    "location": [
+      34.9513524,
+      -120.4342086
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "39 AI PAGE HILL",
+    "address": "195 Page Mill Rd #107, Palo Alto, CA 94306",
+    "location": [
+      37.4264599,
+      -122.1387031
+    ],
+    "country": "EN"
+  },
+  {
     "name": "ROUND1 SOUTH WEST PLAZA",
     "address": "8501 West Bowles Ave., Space 1183 Littleton, CO 80123",
     "location": [
       39.6119798,
       -105.0956537
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "ROUND1 COLORADO MILLS",
+    "address": "14500 W Colfax Avenue, Space 361 Lakewood, CO 80401",
+    "location": [
+      39.7322039,
+      -105.158425
     ],
     "country": "EN"
   },
@@ -12456,6 +12474,15 @@
     "country": "EN"
   },
   {
+    "name": "GAME UNDERGROUND",
+    "address": "349 Moody St, Waltham, MA 02453",
+    "location": [
+      42.3702871,
+      -71.2373325
+    ],
+    "country": "EN"
+  },
+  {
     "name": "ROUND1 GREAT LAKES CROSSING",
     "address": "4220 Baldwin Rd. Suite A502, Auburn Hills, MI. 48326",
     "location": [
@@ -12488,6 +12515,15 @@
     "location": [
       44.966239,
       -92.9841728
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "WILLOWS HUCKLEBERRY LAND",
+    "address": "8730 HWY 2 E HUNGRY HORSE MT 59919",
+    "location": [
+      48.3856642,
+      -114.0704014
     ],
     "country": "EN"
   },
@@ -12596,6 +12632,15 @@
     "location": [
       41.452837,
       -74.3683538
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "JAPAN VILLAGE",
+    "address": "934 3rd Avenue Brooklyn, NY 11232",
+    "location": [
+      40.6560483,
+      -74.0066468
     ],
     "country": "EN"
   },
@@ -13077,6 +13122,15 @@
     "country": "EN"
   },
   {
+    "name": "Q POWER STATION MALL OF ASIA",
+    "address": "3/F North Wing Expansion Area, SM Mall of Asia,OceanDrive,PASAY",
+    "location": [
+      14.5349838,
+      120.9826825
+    ],
+    "country": "EN"
+  },
+  {
     "name": "Q POWER STATION SANTOLAN",
     "address": "3RD FL., SANTOLAN TOWN PLAZA MALL, LITTLE BAGUIO, SAN JUAN CITY",
     "location": [
@@ -13131,6 +13185,24 @@
     "country": "EN"
   },
   {
+    "name": "TIMEZONE TRINOMA MALL",
+    "address": "4th Floor Trinoma North Ave. Bagong Pag-asa, Quezon City",
+    "location": [
+      14.6533554,
+      121.0333699
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "TIMEZONE UP TOWN CENTER",
+    "address": "2F UP Town Center Phase 2 Katipunan Ave. U.P. Campus, Diliman",
+    "location": [
+      14.6507347,
+      121.0746778
+    ],
+    "country": "EN"
+  },
+  {
     "name": "TIMEZONE SM NORTH THE BLOCK",
     "address": "5th Lv SM City North Edsa The Block Sto. Cristo District 1",
     "location": [
@@ -13158,24 +13230,6 @@
     "country": "EN"
   },
   {
-    "name": "TIMEZONE UP TOWN CENTER",
-    "address": "2F UP Town Center Phase 2 Katipunan Ave. U.P. Campus, Diliman",
-    "location": [
-      14.6507347,
-      121.0746778
-    ],
-    "country": "EN"
-  },
-  {
-    "name": "TIMEZONE TRINOMA MALL",
-    "address": "4th Floor Trinoma North Ave. Bagong Pag-asa, Quezon City",
-    "location": [
-      14.6533554,
-      121.0333699
-    ],
-    "country": "EN"
-  },
-  {
     "name": "TIMEZONE ALABANG TOWN CENTER MALL",
     "address": "3rd Floor Alabang Town Center, Alabang, Muntinlupa City",
     "location": [
@@ -13194,6 +13248,15 @@
     "country": "EN"
   },
   {
+    "name": "TIMEZONE GREENHILLS MALL",
+    "address": "Greenhills Mall Phase 1Greenhills Center,Greenhills,SanJuan City",
+    "location": [
+      14.6013406,
+      121.048813
+    ],
+    "country": "EN"
+  },
+  {
     "name": "QUANTUM SM FAIRVIEW",
     "address": "UGF/GF/FF, ANNEX 2, SM City Fairview",
     "location": [
@@ -13203,20 +13266,20 @@
     "country": "EN"
   },
   {
-    "name": "Q POWER STATION-PARKTRIANGLE MALL-BGC",
-    "address": "4F Park Triangle Mall, Fort Bonifacio Global City, Taguig, 1634",
-    "location": [
-      14.5525369,
-      121.0549717
-    ],
-    "country": "EN"
-  },
-  {
     "name": "QUANTUM UPTOWN MALL BGC",
     "address": "Uptown Mall,9th Ave cor36th St,Fort Bonifacio,Taguig,MetroManila",
     "location": [
       14.5565479,
       121.054103
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "Q POWER STATION-PARKTRIANGLE MALL-BGC",
+    "address": "4F Park Triangle Mall, Fort Bonifacio Global City, Taguig, 1634",
+    "location": [
+      14.5525369,
+      121.0549717
     ],
     "country": "EN"
   },
@@ -13352,6 +13415,15 @@
     "location": [
       14.3128036,
       121.0983253
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "QUANTUM SM SEASIDE CEBU",
+    "address": "3104-3106 SM SEASIDE COMPLEX, SOUTH ROAD PROPERTIES, CEBU CITY",
+    "location": [
+      10.2816376,
+      123.8815772
     ],
     "country": "EN"
   },
@@ -13572,6 +13644,15 @@
     "country": "EN"
   },
   {
+    "name": "PALO VINCOM MEGAMALL TIMES CITY",
+    "address": "Lot TL-13B VINCOM MEGA MALL TIMES CITY, No. 458 Minh Khai",
+    "location": [
+      20.9948192,
+      105.86854
+    ],
+    "country": "EN"
+  },
+  {
     "name": "TIMEZONE AEON HAI PHONG",
     "address": "T339,3F,AeonMall Hai Phong,KenhDuong w.,Le Chan Dist,Hai Phong",
     "location": [
@@ -13586,6 +13667,15 @@
     "location": [
       20.8324943,
       106.682241
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "MOLLY FANTASY HAI PHONG 2F",
+    "address": "10 Vo Nguyen Giap,Du Hang Kenh,Le Chan Hai Phong,Vietnam",
+    "location": [
+      20.833226,
+      106.6824513
     ],
     "country": "EN"
   },

@@ -243,15 +243,6 @@
     "country": "JP"
   },
   {
-    "name": "ＭＥＧＡＧＥＴ釧路",
-    "address": "北海道釧路郡釧路町木場２丁目１ー１",
-    "location": [
-      43.0089189731705,
-      144.408003524606
-    ],
-    "country": "JP"
-  },
-  {
     "name": "キャッツアイ恵庭店",
     "address": "北海道恵庭市住吉町２丁目９−１",
     "location": [
@@ -1463,6 +1454,15 @@
     "location": [
       36.4049826,
       139.0794233
+    ],
+    "country": "JP"
+  },
+  {
+    "name": "ｎａｍｃｏけやきウォーク前橋店",
+    "address": "群馬県前橋市文京町２ー１ー１けやきウォーク前橋２Ｆ",
+    "location": [
+      36.3791412495125,
+      139.078086493185
     ],
     "country": "JP"
   },
@@ -3474,6 +3474,15 @@
     "country": "JP"
   },
   {
+    "name": "ＦｅｅｄｙＡｒｃａｄｅ新潟亀田インター",
+    "address": "新潟県新潟市江南区下早通柳田１ー１ー１　イオンモール２階",
+    "location": [
+      37.8760671,
+      139.0812391
+    ],
+    "country": "JP"
+  },
+  {
     "name": "ＧｉＧＯイオンモール新発田",
     "address": "新潟県新発田市住吉町５‐１１‐５イオンモール新発田店２Ｆ",
     "location": [
@@ -3632,6 +3641,15 @@
     "location": [
       36.3251943937006,
       136.411386633135
+    ],
+    "country": "JP"
+  },
+  {
+    "name": "ゲームセンターベティ",
+    "address": "石川県七尾市舟尾町ウ-38",
+    "location": [
+      37.067194940451,
+      136.906991485558
     ],
     "country": "JP"
   },
@@ -5022,15 +5040,6 @@
     "country": "JP"
   },
   {
-    "name": "ｎａｍｃｏ梅田店",
-    "address": "大阪府大阪市北区小松原町３ー３ＯＳビル２Ｆ",
-    "location": [
-      34.7027815174159,
-      135.500396034254
-    ],
-    "country": "JP"
-  },
-  {
     "name": "ＧｉＧＯ東梅田",
     "address": "大阪府大阪市北区堂山町９−２８",
     "location": [
@@ -5049,6 +5058,15 @@
     "country": "JP"
   },
   {
+    "name": "ｎａｍｃｏ梅田店",
+    "address": "大阪府大阪市北区小松原町３ー３ＯＳビル２Ｆ",
+    "location": [
+      34.7027815174159,
+      135.500396034254
+    ],
+    "country": "JP"
+  },
+  {
     "name": "ＧｉＧＯあべのアポロ３Ｆ",
     "address": "大阪府大阪市阿倍野区阿倍野筋１‐５‐３１　アポロビル３Ｆ",
     "location": [
@@ -5063,15 +5081,6 @@
     "location": [
       34.6964966,
       135.5593162
-    ],
-    "country": "JP"
-  },
-  {
-    "name": "ＧｉＧＯ今福",
-    "address": "大阪府大阪市城東区今福東１−９−３４",
-    "location": [
-      34.7009266,
-      135.5574414
     ],
     "country": "JP"
   },
@@ -5256,15 +5265,6 @@
     "country": "JP"
   },
   {
-    "name": "アミパラ大東店",
-    "address": "大阪府大東市南新田２丁目３番５号",
-    "location": [
-      34.7011363065727,
-      135.638596963229
-    ],
-    "country": "JP"
-  },
-  {
     "name": "あそＶＩＶＡ阪急茨木店",
     "address": "大阪府茨木市永代町６−２スポーツプラザ茨木２Ｆ",
     "location": [
@@ -5297,15 +5297,6 @@
     "location": [
       34.4867343,
       135.4180002
-    ],
-    "country": "JP"
-  },
-  {
-    "name": "アミパラ光明池店",
-    "address": "大阪府和泉市室堂町８２４−３６",
-    "location": [
-      34.4717247,
-      135.4765921
     ],
     "country": "JP"
   },
@@ -7020,6 +7011,15 @@
     "country": "EN"
   },
   {
+    "name": "VAN'S PARADISE(TAMSUI)",
+    "address": "No.94 Yingzhuan Rd., Tamsui Dist., New Taipei City,Taiwan",
+    "location": [
+      25.1717774,
+      121.4458778
+    ],
+    "country": "EN"
+  },
+  {
     "name": "TOM'S WORLD (CITY PLAZA@TAMSUI)",
     "address": "4F., No.8, Jhongshan Rd., Tamsui Dist., New Taipei City 25151",
     "location": [
@@ -7164,11 +7164,11 @@
     "country": "EN"
   },
   {
-    "name": "SHIRONEKOYA(ZHONGLI)",
-    "address": "1F., No. 575, Yanping Rd., Zhongli Dist., Taoyuan City 320061",
+    "name": "NEW CITY(ZHONGLI)",
+    "address": "11F,NO.120,SEC.1,ZHONGYANG W.RD,ZHONGLI CITY, TAOYUAN",
     "location": [
-      24.9547944,
-      121.222628
+      24.9584889,
+      121.2203631
     ],
     "country": "EN"
   },
@@ -7182,11 +7182,11 @@
     "country": "EN"
   },
   {
-    "name": "NEW CITY(ZHONGLI)",
-    "address": "11F,NO.120,SEC.1,ZHONGYANG W.RD,ZHONGLI CITY, TAOYUAN",
+    "name": "SHIRONEKOYA(ZHONGLI)",
+    "address": "1F., No. 575, Yanping Rd., Zhongli Dist., Taoyuan City 320061",
     "location": [
-      24.9584889,
-      121.2203631
+      24.9547944,
+      121.222628
     ],
     "country": "EN"
   },
@@ -7209,15 +7209,6 @@
     "country": "EN"
   },
   {
-    "name": "TOM'S WORLD(JHONGSING@HSINCHU)",
-    "address": "1F.,NO.32, LINSEN RD.,HSINCHU CITY,",
-    "location": [
-      24.801872,
-      120.9689311
-    ],
-    "country": "EN"
-  },
-  {
     "name": "TOM'S WORLD(GIANT CITY@HSINCHU)",
     "address": "8F., NO.229, ZHONGYANG RD.,NORTH DIST., HSINCHU CITY",
     "location": [
@@ -7232,6 +7223,15 @@
     "location": [
       24.8032086,
       120.9706468
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "TOM'S WORLD(JHONGSING@HSINCHU)",
+    "address": "1F.,NO.32, LINSEN RD.,HSINCHU CITY,",
+    "location": [
+      24.801872,
+      120.9689311
     ],
     "country": "EN"
   },
@@ -7884,20 +7884,20 @@
     "country": "EN"
   },
   {
-    "name": "MOLLY FANTASY SHAH ALAM",
-    "address": "13/64,Persiaran Akuatik,Seksyen13,40100 Shah Alam,Selangor",
-    "location": [
-      3.0725063,
-      101.5391023
-    ],
-    "country": "EN"
-  },
-  {
     "name": "MOLLY FANTASY SETIA CITY MALL",
     "address": "Bandar Setia Alam,Seksyen U13,40170 Shah Alam",
     "location": [
       3.0946288,
       101.4455208
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "MOLLY FANTASY SHAH ALAM",
+    "address": "13/64,Persiaran Akuatik,Seksyen13,40100 Shah Alam,Selangor",
+    "location": [
+      3.0725063,
+      101.5391023
     ],
     "country": "EN"
   },
@@ -8163,20 +8163,20 @@
     "country": "EN"
   },
   {
-    "name": "ROYAL GAME",
-    "address": "454-1, Jungang-daero, Jung-gu, Daegu",
-    "location": [
-      35.8735075,
-      128.5948787
-    ],
-    "country": "EN"
-  },
-  {
     "name": "NOLJA GAME",
     "address": "2F, 18, Jungang-daero 81-gil, Jung-gu, Daegu",
     "location": [
       35.8698745,
       128.5926402
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "ROYAL GAME",
+    "address": "454-1, Jungang-daero, Jung-gu, Daegu",
+    "location": [
+      35.8735075,
+      128.5948787
     ],
     "country": "EN"
   },
@@ -8487,15 +8487,6 @@
     "country": "EN"
   },
   {
-    "name": "BEEBEE LAND",
-    "address": "R92A, 2F, H853 Fun Factory, Lisboeta, Macau",
-    "location": [
-      22.1415633,
-      113.5729178
-    ],
-    "country": "EN"
-  },
-  {
     "name": "QUANTUM SM NORTH EDSA",
     "address": "SM NORHT EDSA, QUEZON CITY",
     "location": [
@@ -8546,6 +8537,15 @@
     "location": [
       10.6707928,
       122.9426587
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "Q POWER STATION MALL OF ASIA",
+    "address": "3/F North Wing Expansion Area, SM Mall of Asia,OceanDrive,PASAY",
+    "location": [
+      14.5349838,
+      120.9826825
     ],
     "country": "EN"
   },
@@ -8708,6 +8708,15 @@
     "location": [
       20.9895625,
       105.7513125
+    ],
+    "country": "EN"
+  },
+  {
+    "name": "PALO VINCOM MEGAMALL TIMES CITY",
+    "address": "Lot TL-13B VINCOM MEGA MALL TIMES CITY, No. 458 Minh Khai",
+    "location": [
+      20.9948192,
+      105.86854
     ],
     "country": "EN"
   },
