@@ -23,31 +23,12 @@ jobs:
           ref: master
           persist-credentials: true
 
-      - name: Start Japanese VPN
-        run: |
-          git clone https://github.com/5seg/vpngate-proxy.git /tmp/vpngate
-          cd /tmp/vpngate
-          docker compose up -d
-      
-      - name: Wait for VPN
-        run: |
-          curl --fail --retry 20 --retry-all-errors \
-            --retry-delay 5 --max-time 10 \
-            --proxy http://127.0.0.1:1080 \
-            https://ipinfo.io/country | grep -x JP
-      
       - name: Run Crawler
         env:
           HTTP_PROXY: http://127.0.0.1:1080
           HTTPS_PROXY: http://127.0.0.1:1080
         run: |
           python3 storemap.py
-      
-      - name: Stop VPN
-        if: always()
-        run: |
-          cd /tmp/vpngate
-          docker compose down
 
       - name: Commit
         run: |
